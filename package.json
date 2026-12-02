@@ -1,0 +1,10 @@
+{
+  "name": "animal-friends",
+  "private": true,
+  "type": "module",
+  "description": "Touch games about animals for a 3-year-old. No dependencies, no build step.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  }
+}

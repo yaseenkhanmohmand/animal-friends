@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#F7C55A"/>
+  <!-- a friendly round bear-ish face, drawn from simple shapes -->
+  <circle cx="150" cy="150" r="62" fill="#c98a4b"/>
+  <circle cx="362" cy="150" r="62" fill="#c98a4b"/>
+  <circle cx="150" cy="150" r="32" fill="#f5c897"/>
+  <circle cx="362" cy="150" r="32" fill="#f5c897"/>
+  <circle cx="256" cy="268" r="160" fill="#d99a5b"/>
+  <ellipse cx="256" cy="318" rx="88" ry="70" fill="#f5d7b0"/>
+  <circle cx="196" cy="238" r="20" fill="#2A2B3D"/>
+  <circle cx="316" cy="238" r="20" fill="#2A2B3D"/>
+  <circle cx="203" cy="231" r="6" fill="#fff"/>
+  <circle cx="323" cy="231" r="6" fill="#fff"/>
+  <ellipse cx="256" cy="292" rx="28" ry="20" fill="#2A2B3D"/>
+  <path d="M222 336 q34 30 68 0" stroke="#2A2B3D" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="160" cy="300" r="20" fill="#ff9eb0" opacity=".7"/>
+  <circle cx="352" cy="300" r="20" fill="#ff9eb0" opacity=".7"/>
+</svg>

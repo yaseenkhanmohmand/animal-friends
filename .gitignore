@@ -1,0 +1,12 @@
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Local tooling and OS leftovers
+.playwright-mcp/
+.DS_Store
+__pycache__/
+
+# Local QA logs and recordings: keep them local
+test-records/

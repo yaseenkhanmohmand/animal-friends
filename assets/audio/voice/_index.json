@@ -1,0 +1,2429 @@
+{
+ "_note": "Written by tools/make_voice.py; do not edit by hand.",
+ "clips": {
+  "ankylosaurus": {
+   "hash": "752673ab6df99cf4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Ankylosaurus",
+   "seconds": 1.15
+  },
+  "ankylosaurus_sound": {
+   "hash": "9801d86c723cdd2c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Thump thump!",
+   "seconds": 0.94
+  },
+  "ask_bee": {
+   "hash": "b24df820c63c4f26",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you buzz like a bee?",
+   "seconds": 1.49
+  },
+  "ask_cat": {
+   "hash": "85b2691ae13b795a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you say meow?",
+   "seconds": 1.18
+  },
+  "ask_cow": {
+   "hash": "8aafe24ae56c2daa",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you say moo?",
+   "seconds": 1.07
+  },
+  "ask_dog": {
+   "hash": "425960d19be23056",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you say woof?",
+   "seconds": 1.15
+  },
+  "ask_duck": {
+   "hash": "fdba9dbbb86d2003",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you say quack?",
+   "seconds": 1.19
+  },
+  "ask_elephant": {
+   "hash": "d641fd487b39dfe6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you make a long trunk?",
+   "seconds": 1.51
+  },
+  "ask_frog": {
+   "hash": "b496c88cac76eb39",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you jump like a frog?",
+   "seconds": 1.5
+  },
+  "ask_lion": {
+   "hash": "b395445dd22346d4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you roar like a lion?",
+   "seconds": 1.5
+  },
+  "ask_monkey": {
+   "hash": "29355e1f5bb20152",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "What does the monkey eat?",
+   "seconds": 1.41
+  },
+  "ask_trex": {
+   "hash": "55c33ffaf6ef440c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Can you make tiny arms?",
+   "seconds": 1.5
+  },
+  "bear": {
+   "hash": "8c578ed3e9d5fec6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Bear",
+   "seconds": 0.62
+  },
+  "bear_sound": {
+   "hash": "40aa89c579328ad5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Growl!",
+   "seconds": 0.7
+  },
+  "bee": {
+   "hash": "f57794503e0baaa4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Bee",
+   "seconds": 0.6
+  },
+  "bee_sound": {
+   "hash": "2984138362da8f67",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Buzz buzz!",
+   "seconds": 0.94
+  },
+  "brachiosaurus": {
+   "hash": "22a62c8ae8e27c9a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Brachiosaurus",
+   "seconds": 1.12
+  },
+  "brachiosaurus_sound": {
+   "hash": "66fcd4831cddaae5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Munch munch!",
+   "seconds": 1.04
+  },
+  "cat": {
+   "hash": "48735c4fae42d150",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Cat",
+   "seconds": 0.61
+  },
+  "cat_sound": {
+   "hash": "bb93ecb5dee5bde4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Meow!",
+   "seconds": 0.69
+  },
+  "chicken": {
+   "hash": "d003dadb78981e29",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Chicken",
+   "seconds": 0.74
+  },
+  "chicken_sound": {
+   "hash": "8697c074d9639688",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Cluck cluck!",
+   "seconds": 0.94
+  },
+  "colour_blue": {
+   "hash": "7fa1550c7fa02e71",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Blue!",
+   "seconds": 0.64
+  },
+  "colour_brown": {
+   "hash": "ce959100716349ab",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Brown!",
+   "seconds": 0.72
+  },
+  "colour_green": {
+   "hash": "8db61674f3d62251",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Green!",
+   "seconds": 0.72
+  },
+  "colour_purple": {
+   "hash": "944b1f9eeeea6ad8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Purple!",
+   "seconds": 0.76
+  },
+  "colour_red": {
+   "hash": "dc89d85ecd45a730",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Red!",
+   "seconds": 0.68
+  },
+  "colour_yellow": {
+   "hash": "d38cb7587db3970a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Yellow!",
+   "seconds": 0.72
+  },
+  "cow": {
+   "hash": "71e26099295bfff7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Cow",
+   "seconds": 0.56
+  },
+  "cow_sound": {
+   "hash": "565f923aa7a886d9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Moo!",
+   "seconds": 0.61
+  },
+  "crocodile": {
+   "hash": "0a6806dd3169fe87",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Crocodile",
+   "seconds": 0.85
+  },
+  "crocodile_sound": {
+   "hash": "724c4e1201e92e89",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Snap snap!",
+   "seconds": 1.01
+  },
+  "dog": {
+   "hash": "0eb129bf94594aae",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Dog",
+   "seconds": 0.62
+  },
+  "dog_sound": {
+   "hash": "607db0bc8b514e6d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Woof woof!",
+   "seconds": 0.88
+  },
+  "duck": {
+   "hash": "3b67f1c91f4f245f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Duck",
+   "seconds": 0.62
+  },
+  "duck_sound": {
+   "hash": "4745132872490e2e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Quack quack!",
+   "seconds": 0.93
+  },
+  "eats_ankylosaurus": {
+   "hash": "13d7429e9d770094",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Ankylosaurus eats leaves.",
+   "seconds": 1.67
+  },
+  "eats_bear": {
+   "hash": "013775a7a0c579ec",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Bear eats berries.",
+   "seconds": 1.22
+  },
+  "eats_bee": {
+   "hash": "e70d4a3288b23f3a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Bee drinks from flowers.",
+   "seconds": 1.47
+  },
+  "eats_brachiosaurus": {
+   "hash": "80ae985767dd28bc",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Brachiosaurus eats leaves.",
+   "seconds": 1.6
+  },
+  "eats_cat": {
+   "hash": "8ccfba94d343ffd7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Cat eats fish.",
+   "seconds": 1.14
+  },
+  "eats_chicken": {
+   "hash": "2066d3a96cad6def",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Chicken eats corn.",
+   "seconds": 1.24
+  },
+  "eats_cow": {
+   "hash": "6b54f195f05d7c8d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Cow eats grass.",
+   "seconds": 1.14
+  },
+  "eats_crocodile": {
+   "hash": "dd9fce1c17bafdf2",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Crocodile eats meat.",
+   "seconds": 1.36
+  },
+  "eats_dog": {
+   "hash": "b1c20e231db12130",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Dog eats meat.",
+   "seconds": 1.16
+  },
+  "eats_duck": {
+   "hash": "f5ee2d97b110677e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Duck eats corn.",
+   "seconds": 1.14
+  },
+  "eats_elephant": {
+   "hash": "e598b924bf589216",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Elephant eats leaves.",
+   "seconds": 1.4
+  },
+  "eats_fish": {
+   "hash": "39feee58bd5f9878",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Fish eats tiny bugs.",
+   "seconds": 1.54
+  },
+  "eats_frog": {
+   "hash": "3a2297777da1a632",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Frog eats bugs.",
+   "seconds": 1.27
+  },
+  "eats_giraffe": {
+   "hash": "140e1025ce0b3deb",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Giraffe eats leaves.",
+   "seconds": 1.29
+  },
+  "eats_horse": {
+   "hash": "f9a78ce140212b29",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Horse eats grass.",
+   "seconds": 1.25
+  },
+  "eats_koala": {
+   "hash": "1c25c593136e7097",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Koala eats leaves.",
+   "seconds": 1.31
+  },
+  "eats_lion": {
+   "hash": "f7b504a74f1171d4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Lion eats meat.",
+   "seconds": 1.25
+  },
+  "eats_monkey": {
+   "hash": "2dfebb0b3ea291e1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Monkey eats bananas.",
+   "seconds": 1.52
+  },
+  "eats_mouse": {
+   "hash": "35360148482c7120",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Mouse eats corn.",
+   "seconds": 1.21
+  },
+  "eats_owl": {
+   "hash": "e311bc61ba0ea4ec",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Owl eats meat.",
+   "seconds": 1.1
+  },
+  "eats_panda": {
+   "hash": "484bcc8cae0ab9ad",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Panda eats bamboo.",
+   "seconds": 1.33
+  },
+  "eats_penguin": {
+   "hash": "2a35019d73de319f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Penguin eats fish.",
+   "seconds": 1.27
+  },
+  "eats_pteranodon": {
+   "hash": "128b4431937884b8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pteranodon eats fish.",
+   "seconds": 1.45
+  },
+  "eats_rabbit": {
+   "hash": "6c51b73c583adbe3",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Rabbit eats carrots.",
+   "seconds": 1.38
+  },
+  "eats_sheep": {
+   "hash": "6e6bdd360cf5ddd5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Sheep eats grass.",
+   "seconds": 1.22
+  },
+  "eats_spinosaurus": {
+   "hash": "d7ad611eb7cc9a72",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Spinosaurus eats fish.",
+   "seconds": 1.57
+  },
+  "eats_stegosaurus": {
+   "hash": "491ef0834c7c992a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Stegosaurus eats leaves.",
+   "seconds": 1.6
+  },
+  "eats_tiger": {
+   "hash": "86baa7581173fde0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Tiger eats meat.",
+   "seconds": 1.22
+  },
+  "eats_trex": {
+   "hash": "593850cb8c907e9a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "T-rex eats meat.",
+   "seconds": 1.26
+  },
+  "eats_triceratops": {
+   "hash": "b1cac27b1011798a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Triceratops eats leaves.",
+   "seconds": 1.67
+  },
+  "eats_velociraptor": {
+   "hash": "be46426ded76e47e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Velociraptor eats meat.",
+   "seconds": 1.65
+  },
+  "eats_whale": {
+   "hash": "6edafdfbb1559859",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Whale eats lots of fish.",
+   "seconds": 1.59
+  },
+  "elephant": {
+   "hash": "d48f07feb6fc19b9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Elephant",
+   "seconds": 0.83
+  },
+  "elephant_sound": {
+   "hash": "101c15a9529e8489",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Toot toot!",
+   "seconds": 0.9
+  },
+  "feed_ask": {
+   "hash": "0a44bf60b5ab0dbc",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "I'm hungry! What do I eat?",
+   "seconds": 1.78
+  },
+  "find_butterfly": {
+   "hash": "67313ade38bee82f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A butterfly! Flutter, flutter!",
+   "seconds": 1.96
+  },
+  "find_there": {
+   "hash": "ef713236e63183d5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Oh! There you are!",
+   "seconds": 1.2
+  },
+  "fish": {
+   "hash": "3f3f8baad08c9ccc",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Fish",
+   "seconds": 0.67
+  },
+  "fish_sound": {
+   "hash": "ab821f7414a650dd",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Blub blub!",
+   "seconds": 0.96
+  },
+  "found_ankylosaurus": {
+   "hash": "ae1467b699088c10",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "An-ky-lo-saur-us. Ankylosaurus has a club tail!",
+   "seconds": 5.48
+  },
+  "found_bear": {
+   "hash": "12755f3a22f6f0b0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A bear! Bear has big, soft paws.",
+   "seconds": 2.44
+  },
+  "found_bee": {
+   "hash": "df1c928429fc157d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A bee! Bee makes honey.",
+   "seconds": 1.51
+  },
+  "found_brachiosaurus": {
+   "hash": "224fd85cfab607a5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Brach-i-o-saur-us. Brachiosaurus has a very long neck!",
+   "seconds": 5.47
+  },
+  "found_cat": {
+   "hash": "8aabcee267c5da0c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A cat! Cat has long whiskers.",
+   "seconds": 2.19
+  },
+  "found_chicken": {
+   "hash": "b27de569646067a5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A chicken! Chicken lays eggs.",
+   "seconds": 2.06
+  },
+  "found_cow": {
+   "hash": "73c7ab039fa28286",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A cow! Cow gives us milk.",
+   "seconds": 1.83
+  },
+  "found_crocodile": {
+   "hash": "64cf51cb029d8b08",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A crocodile! Crocodile has a long tail.",
+   "seconds": 2.77
+  },
+  "found_dog": {
+   "hash": "2aab83ba4a3c788d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A dog! Dog wags its tail.",
+   "seconds": 2.02
+  },
+  "found_duck": {
+   "hash": "29205977f00b5a6d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A duck! Duck likes to swim.",
+   "seconds": 1.82
+  },
+  "found_elephant": {
+   "hash": "d45fa7d4b13bc0d1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "An elephant! Elephant has a long trunk.",
+   "seconds": 2.67
+  },
+  "found_fish": {
+   "hash": "3d8e06d445b464a6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A fish! Fish swims with fins.",
+   "seconds": 2.19
+  },
+  "found_frog": {
+   "hash": "06f231966127bf72",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A frog! Frog can jump high.",
+   "seconds": 2.02
+  },
+  "found_giraffe": {
+   "hash": "c28c5bf11f305d33",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A giraffe! Giraffe has a long, long neck.",
+   "seconds": 2.63
+  },
+  "found_horse": {
+   "hash": "a1c58a942d7827e5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A horse! Horse can run fast.",
+   "seconds": 2.03
+  },
+  "found_koala": {
+   "hash": "4e9ac33c06046f88",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A koala! Koala hugs the tree.",
+   "seconds": 2.35
+  },
+  "found_lion": {
+   "hash": "c35caa0f67072197",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A lion! Lion has a fluffy mane.",
+   "seconds": 2.32
+  },
+  "found_monkey": {
+   "hash": "fac2ca5d79eb4ae1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A monkey! Monkey has a curly tail.",
+   "seconds": 2.44
+  },
+  "found_mouse": {
+   "hash": "51fac18e0c69cce7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A mouse! Mouse is very small.",
+   "seconds": 2.02
+  },
+  "found_owl": {
+   "hash": "69c4265878fedbc1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "An owl! Owl has big eyes.",
+   "seconds": 1.96
+  },
+  "found_panda": {
+   "hash": "6dbff16e24f28c26",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A panda! Panda loves to munch bamboo.",
+   "seconds": 2.54
+  },
+  "found_penguin": {
+   "hash": "daabce597d9f98f3",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A penguin! Penguin waddles on the ice.",
+   "seconds": 2.52
+  },
+  "found_pteranodon": {
+   "hash": "240adb23daaa28b8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pter-an-o-don. Pteranodon can fly!",
+   "seconds": 3.98
+  },
+  "found_rabbit": {
+   "hash": "94dee2e1f3df85c6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A rabbit! Rabbit has long ears.",
+   "seconds": 2.15
+  },
+  "found_sheep": {
+   "hash": "c89b99865de7d2b0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A sheep! Sheep has soft, curly wool.",
+   "seconds": 2.46
+  },
+  "found_spinosaurus": {
+   "hash": "2482694145f05c81",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Spi-no-saur-us. Spinosaurus has a sail on its back!",
+   "seconds": 5.07
+  },
+  "found_stegosaurus": {
+   "hash": "dd2139fad7f79af9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Steg-o-saur-us. Stegosaurus has plates on its back!",
+   "seconds": 4.76
+  },
+  "found_tiger": {
+   "hash": "48c2a5ca2e270d7e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A tiger! Tiger has black stripes.",
+   "seconds": 2.44
+  },
+  "found_trex": {
+   "hash": "9acc883499236032",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "T... rex. T-rex has tiny arms!",
+   "seconds": 3.11
+  },
+  "found_triceratops": {
+   "hash": "fe0933e70c94e187",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Tri-cer-a-tops. Triceratops has three horns!",
+   "seconds": 4.63
+  },
+  "found_velociraptor": {
+   "hash": "2790a8284afa5a9c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Ve-loc-i-rap-tor. Velociraptor runs very fast!",
+   "seconds": 5.67
+  },
+  "found_whale": {
+   "hash": "fabde2ee23693da7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A whale! Whale is very, very big.",
+   "seconds": 2.36
+  },
+  "frog": {
+   "hash": "5a9be7ac6d979ce0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Frog",
+   "seconds": 0.58
+  },
+  "frog_sound": {
+   "hash": "c948ec53f1edf46a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Ribbit!",
+   "seconds": 0.77
+  },
+  "giraffe": {
+   "hash": "56151fd506603705",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Giraffe",
+   "seconds": 0.73
+  },
+  "giraffe_sound": {
+   "hash": "66fcd4831cddaae5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Munch munch!",
+   "seconds": 1.04
+  },
+  "hatch_soon": {
+   "hash": "60ed794633ee218b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Crack, crack! It's hatching!",
+   "seconds": 1.6
+  },
+  "horse": {
+   "hash": "edc5134033662b11",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Horse",
+   "seconds": 0.69
+  },
+  "horse_sound": {
+   "hash": "f7ffa8b067ee005c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Neigh!",
+   "seconds": 0.65
+  },
+  "intro_album": {
+   "hash": "4b1e4427c3612317",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "My animals!",
+   "seconds": 1.04
+  },
+  "intro_album_empty": {
+   "hash": "8596e6837cba37f1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find animals to fill your book!",
+   "seconds": 1.82
+  },
+  "intro_bubbles": {
+   "hash": "bdfa7eb80f2cdcaf",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubbles!",
+   "seconds": 1.12
+  },
+  "intro_colour": {
+   "hash": "1644f0a432a832f6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Let's colour it in!",
+   "seconds": 1.21
+  },
+  "intro_feed": {
+   "hash": "f021a7039d2488da",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Who is hungry?",
+   "seconds": 1.02
+  },
+  "intro_find": {
+   "hash": "36cb3d37ac75f9a8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Who is hiding?",
+   "seconds": 0.99
+  },
+  "intro_hatch": {
+   "hash": "c4cb28b2a9e2e003",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Tap the egg! Who's inside?",
+   "seconds": 1.88
+  },
+  "intro_pairs": {
+   "hash": "d3c1a2e014a9cf19",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find two the same!",
+   "seconds": 1.22
+  },
+  "intro_peekaboo": {
+   "hash": "fbb96f84ee011266",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Who's at the window?",
+   "seconds": 1.19
+  },
+  "intro_puzzle": {
+   "hash": "2c81c205556a19d8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Let's make a picture!",
+   "seconds": 1.33
+  },
+  "intro_shadow": {
+   "hash": "8c582f48a0882366",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Where is my shadow?",
+   "seconds": 1.22
+  },
+  "intro_tickle": {
+   "hash": "cf03f7fbf7360e98",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Tickle, tickle!",
+   "seconds": 1.08
+  },
+  "intro_tracks": {
+   "hash": "3e0ca59e22c21bc4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Whose footprints? Let's follow them!",
+   "seconds": 2.06
+  },
+  "koala": {
+   "hash": "d1257e01ed8e60f4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Koala",
+   "seconds": 0.76
+  },
+  "koala_sound": {
+   "hash": "db5d6e5cdbfec56b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Yawn!",
+   "seconds": 0.69
+  },
+  "likes_bamboo": {
+   "hash": "a64d97ea8b7f088a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like bamboo!",
+   "seconds": 2.05
+  },
+  "likes_bananas": {
+   "hash": "442e47b98c51f798",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like bananas!",
+   "seconds": 2.1
+  },
+  "likes_berries": {
+   "hash": "571552c201a20394",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like berries!",
+   "seconds": 1.98
+  },
+  "likes_bugs": {
+   "hash": "890b7df2065fca9e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like bugs!",
+   "seconds": 1.92
+  },
+  "likes_carrots": {
+   "hash": "8ee3b4741f08fe8c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like carrots!",
+   "seconds": 1.97
+  },
+  "likes_corn": {
+   "hash": "fc1bb271cbfdcc7a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like corn!",
+   "seconds": 1.8
+  },
+  "likes_fish": {
+   "hash": "12f1b8556159aed6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like fish!",
+   "seconds": 1.8
+  },
+  "likes_flowers": {
+   "hash": "2d67c5ca681bd29c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like flowers!",
+   "seconds": 1.97
+  },
+  "likes_grass": {
+   "hash": "d87e7094d7aca1df",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like grass!",
+   "seconds": 1.91
+  },
+  "likes_leaves": {
+   "hash": "d417f3138203c1f3",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like leaves!",
+   "seconds": 1.93
+  },
+  "likes_meat": {
+   "hash": "5d08123e07398583",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "No, thank you. I like meat!",
+   "seconds": 1.82
+  },
+  "lion": {
+   "hash": "ffee89e3ddeb59c5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Lion",
+   "seconds": 0.7
+  },
+  "lion_sound": {
+   "hash": "31b3b264888ed2a8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Roar!",
+   "seconds": 0.68
+  },
+  "monkey": {
+   "hash": "bfbd4b7b5252bb61",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Monkey",
+   "seconds": 0.86
+  },
+  "monkey_sound": {
+   "hash": "bacd7493cec505a6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Ooh ooh ah ah!",
+   "seconds": 1.03
+  },
+  "mouse": {
+   "hash": "55c1520824a84d75",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Mouse",
+   "seconds": 0.7
+  },
+  "mouse_sound": {
+   "hash": "33cc096870cddc27",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Squeak!",
+   "seconds": 0.78
+  },
+  "new_friend": {
+   "hash": "74ea1b461939fa2f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "A new friend!",
+   "seconds": 0.97
+  },
+  "owl": {
+   "hash": "72992b75e60c8806",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Owl",
+   "seconds": 0.61
+  },
+  "owl_sound": {
+   "hash": "68e965384e2c31cb",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hoot hoot!",
+   "seconds": 0.88
+  },
+  "panda": {
+   "hash": "f7d9ea7f39806352",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Panda",
+   "seconds": 0.79
+  },
+  "panda_sound": {
+   "hash": "aaea06f58ff934ab",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Nom nom!",
+   "seconds": 0.9
+  },
+  "peekaboo": {
+   "hash": "754d0da129343d02",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Peekaboo! I see you!",
+   "seconds": 1.52
+  },
+  "penguin": {
+   "hash": "d84ab159ca3690f6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Penguin",
+   "seconds": 0.75
+  },
+  "penguin_sound": {
+   "hash": "79c82e959a994f4f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Waddle waddle!",
+   "seconds": 1.08
+  },
+  "pop_ankylosaurus": {
+   "hash": "7450097d7682fbaf",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the ankylosaurus!",
+   "seconds": 2.1
+  },
+  "pop_bear": {
+   "hash": "319bef69d9925d9f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the bear!",
+   "seconds": 1.52
+  },
+  "pop_bee": {
+   "hash": "478ff26ac72738c4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the bee!",
+   "seconds": 1.52
+  },
+  "pop_brachiosaurus": {
+   "hash": "ea090a8accf38421",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the brachiosaurus!",
+   "seconds": 2.07
+  },
+  "pop_cat": {
+   "hash": "92b79f7033939669",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the cat!",
+   "seconds": 1.58
+  },
+  "pop_chicken": {
+   "hash": "3cb94097eec6595e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the chicken!",
+   "seconds": 1.65
+  },
+  "pop_cow": {
+   "hash": "486fccae0bab3e17",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the cow!",
+   "seconds": 1.57
+  },
+  "pop_crocodile": {
+   "hash": "25ec25af7a9d7170",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the crocodile!",
+   "seconds": 1.84
+  },
+  "pop_dog": {
+   "hash": "384dfc0b2f82c7f0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the dog!",
+   "seconds": 1.55
+  },
+  "pop_duck": {
+   "hash": "e8e2a22c3b02027a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the duck!",
+   "seconds": 1.58
+  },
+  "pop_elephant": {
+   "hash": "2089f43499cb11ee",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the elephant!",
+   "seconds": 1.77
+  },
+  "pop_fish": {
+   "hash": "2f49310a334f6eb4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the fish!",
+   "seconds": 1.57
+  },
+  "pop_found": {
+   "hash": "42aa22bdbd5b3203",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You found it!",
+   "seconds": 0.96
+  },
+  "pop_frog": {
+   "hash": "e4d46eb6dd13c94e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the frog!",
+   "seconds": 1.6
+  },
+  "pop_giraffe": {
+   "hash": "244a4c21a3441a29",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the giraffe!",
+   "seconds": 1.69
+  },
+  "pop_horse": {
+   "hash": "f1ce07ad5e240be0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the horse!",
+   "seconds": 1.59
+  },
+  "pop_koala": {
+   "hash": "a02878864443553b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the koala!",
+   "seconds": 1.72
+  },
+  "pop_lion": {
+   "hash": "891c8b78f6f866c8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the lion!",
+   "seconds": 1.58
+  },
+  "pop_monkey": {
+   "hash": "1e843432ba1776b4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the monkey!",
+   "seconds": 1.69
+  },
+  "pop_mouse": {
+   "hash": "0ad12d64d4c4e5c0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the mouse!",
+   "seconds": 1.55
+  },
+  "pop_owl": {
+   "hash": "6c06ba6e6eeac96f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the owl!",
+   "seconds": 1.53
+  },
+  "pop_panda": {
+   "hash": "bb07ecd23fa7d04a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the panda!",
+   "seconds": 1.6
+  },
+  "pop_penguin": {
+   "hash": "6c487ed10483b868",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the penguin!",
+   "seconds": 1.62
+  },
+  "pop_pteranodon": {
+   "hash": "08831cc4c3ace369",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the pteranodon!",
+   "seconds": 1.92
+  },
+  "pop_rabbit": {
+   "hash": "e384cdc5349ec48d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the rabbit!",
+   "seconds": 1.64
+  },
+  "pop_sheep": {
+   "hash": "d744dd0baca5e155",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the sheep!",
+   "seconds": 1.55
+  },
+  "pop_spinosaurus": {
+   "hash": "7a2cf2ac543c2378",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the spinosaurus!",
+   "seconds": 1.94
+  },
+  "pop_stegosaurus": {
+   "hash": "019192425d5c4004",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the stegosaurus!",
+   "seconds": 2.01
+  },
+  "pop_tiger": {
+   "hash": "46402c3748a61674",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the tiger!",
+   "seconds": 1.62
+  },
+  "pop_trex": {
+   "hash": "0e1db6c8fe70e405",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the T-rex!",
+   "seconds": 1.7
+  },
+  "pop_triceratops": {
+   "hash": "41d391ad84469fcc",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the triceratops!",
+   "seconds": 2.07
+  },
+  "pop_velociraptor": {
+   "hash": "e0d120b7a3e00a18",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the velociraptor!",
+   "seconds": 2.16
+  },
+  "pop_whale": {
+   "hash": "1e979312303c96e7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop the bubble with the whale!",
+   "seconds": 1.55
+  },
+  "praise_1": {
+   "hash": "7f6dd03e6c9e6901",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You did it!",
+   "seconds": 0.92
+  },
+  "praise_2": {
+   "hash": "2a3832c98d0227c7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You kept trying, and you did it!",
+   "seconds": 1.82
+  },
+  "praise_3": {
+   "hash": "48592b4a5e118f4d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You kept going to the end!",
+   "seconds": 1.49
+  },
+  "praise_4": {
+   "hash": "f03d5ad739a7d0b4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You did it all by yourself!",
+   "seconds": 1.52
+  },
+  "praise_bubbles_1": {
+   "hash": "a79352974c39fa51",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You popped so many bubbles!",
+   "seconds": 1.58
+  },
+  "praise_bubbles_2": {
+   "hash": "5d4b322df12d0988",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pop, pop, pop! You did it!",
+   "seconds": 1.9
+  },
+  "praise_colour_1": {
+   "hash": "fcc8d6baddec51f9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You coloured it all in!",
+   "seconds": 1.32
+  },
+  "praise_colour_2": {
+   "hash": "842b7fc9270cf5d1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Look at all your colours!",
+   "seconds": 1.41
+  },
+  "praise_feed_1": {
+   "hash": "f117701763f205d0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You gave everyone their food!",
+   "seconds": 1.67
+  },
+  "praise_feed_2": {
+   "hash": "12cbe17f2a90568b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Munch, munch! Everyone is full!",
+   "seconds": 1.92
+  },
+  "praise_find_1": {
+   "hash": "df00088afd68d67f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You looked in every place!",
+   "seconds": 1.65
+  },
+  "praise_find_2": {
+   "hash": "bcd9d1b6a88a3b17",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You found them all!",
+   "seconds": 1.13
+  },
+  "praise_hatch_1": {
+   "hash": "8aace98226a0074f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You helped the egg hatch!",
+   "seconds": 1.41
+  },
+  "praise_hatch_2": {
+   "hash": "d0422adbbbf35f37",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Tap, tap, crack! Hello, baby!",
+   "seconds": 2.18
+  },
+  "praise_listen_1": {
+   "hash": "bc235cc89b6d9a9e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You listened and found it!",
+   "seconds": 1.6
+  },
+  "praise_pairs_1": {
+   "hash": "08a994bafd15e5e9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You found the matching pairs!",
+   "seconds": 1.66
+  },
+  "praise_pairs_2": {
+   "hash": "df84cd865aa07812",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You remembered where they were!",
+   "seconds": 1.56
+  },
+  "praise_peekaboo_1": {
+   "hash": "e2f9f835af69b718",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You found everyone at the windows!",
+   "seconds": 1.92
+  },
+  "praise_peekaboo_2": {
+   "hash": "0331ad204233a19a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Peekaboo! You saw them all!",
+   "seconds": 1.75
+  },
+  "praise_puzzle_1": {
+   "hash": "e8672243bcb9d2de",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You fitted every piece!",
+   "seconds": 1.66
+  },
+  "praise_puzzle_2": {
+   "hash": "e1562ecb1bf6c0dd",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You put the picture together!",
+   "seconds": 1.62
+  },
+  "praise_shadow_1": {
+   "hash": "bfe160389a5919a3",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You matched every shadow!",
+   "seconds": 1.51
+  },
+  "praise_shadow_2": {
+   "hash": "76bb10e0cce1cd1b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Every animal found its shadow!",
+   "seconds": 1.83
+  },
+  "praise_tracks_1": {
+   "hash": "d90b2ea00acce1cf",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You followed the footprints!",
+   "seconds": 1.53
+  },
+  "praise_tracks_2": {
+   "hash": "89f7342a9fd78687",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "You followed every single step!",
+   "seconds": 2.01
+  },
+  "pteranodon": {
+   "hash": "5d6af9bcd330c584",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Pteranodon",
+   "seconds": 0.89
+  },
+  "pteranodon_sound": {
+   "hash": "b019d8046d7cdf45",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Whoosh!",
+   "seconds": 0.71
+  },
+  "rabbit": {
+   "hash": "4ea93dfb214b46a9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Rabbit",
+   "seconds": 0.73
+  },
+  "rabbit_sound": {
+   "hash": "c9e2826639537bb6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hop hop!",
+   "seconds": 0.85
+  },
+  "sheep": {
+   "hash": "8df1b307b69868d7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Sheep",
+   "seconds": 0.64
+  },
+  "sheep_sound": {
+   "hash": "e0993a27446c0200",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Baa!",
+   "seconds": 0.62
+  },
+  "spinosaurus": {
+   "hash": "12fffad6078bbe42",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Spinosaurus",
+   "seconds": 1.08
+  },
+  "spinosaurus_sound": {
+   "hash": "1c6b1eb5a1559ff6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Splish splash!",
+   "seconds": 1.14
+  },
+  "stegosaurus": {
+   "hash": "8b7954618c75615a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Stegosaurus",
+   "seconds": 1.1
+  },
+  "stegosaurus_sound": {
+   "hash": "a8e417f32a27d93d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Swish swish!",
+   "seconds": 0.96
+  },
+  "thats_ankylosaurus": {
+   "hash": "cb26144f883fb4f3",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the ankylosaurus.",
+   "seconds": 2.05
+  },
+  "thats_bear": {
+   "hash": "f004a26cd9a3d3a2",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the bear.",
+   "seconds": 1.44
+  },
+  "thats_bee": {
+   "hash": "7cdc2c904919fab1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the bee.",
+   "seconds": 1.44
+  },
+  "thats_brachiosaurus": {
+   "hash": "1600e66362690338",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the brachiosaurus.",
+   "seconds": 2.06
+  },
+  "thats_cat": {
+   "hash": "2f543324f2d592b0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the cat.",
+   "seconds": 1.41
+  },
+  "thats_chicken": {
+   "hash": "de8a1eb7778f8cd4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the chicken.",
+   "seconds": 1.59
+  },
+  "thats_cow": {
+   "hash": "3165e6ece4049828",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the cow.",
+   "seconds": 1.4
+  },
+  "thats_crocodile": {
+   "hash": "edabc552ac7b0d97",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the crocodile.",
+   "seconds": 1.75
+  },
+  "thats_dog": {
+   "hash": "26623a465c5728fc",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the dog.",
+   "seconds": 1.46
+  },
+  "thats_duck": {
+   "hash": "7949f08937451f82",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the duck.",
+   "seconds": 1.45
+  },
+  "thats_elephant": {
+   "hash": "0a00969a721e121f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the elephant.",
+   "seconds": 1.75
+  },
+  "thats_fish": {
+   "hash": "9c49b0227660206b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the fish.",
+   "seconds": 1.46
+  },
+  "thats_frog": {
+   "hash": "d7cab87ae20ff396",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the frog.",
+   "seconds": 1.48
+  },
+  "thats_giraffe": {
+   "hash": "a0e87448a5404c83",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the giraffe.",
+   "seconds": 1.58
+  },
+  "thats_horse": {
+   "hash": "60fc7bd4df95039c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the horse.",
+   "seconds": 1.45
+  },
+  "thats_koala": {
+   "hash": "44001f864bf4ff05",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the koala.",
+   "seconds": 1.59
+  },
+  "thats_lion": {
+   "hash": "7050b8eb03a653d1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the lion.",
+   "seconds": 1.46
+  },
+  "thats_monkey": {
+   "hash": "6b5a9afa2300e923",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the monkey.",
+   "seconds": 1.59
+  },
+  "thats_mouse": {
+   "hash": "2849b66d63e36272",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the mouse.",
+   "seconds": 1.45
+  },
+  "thats_owl": {
+   "hash": "25325daa882fd8bd",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the owl.",
+   "seconds": 1.43
+  },
+  "thats_panda": {
+   "hash": "391f4a2dd1f59913",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the panda.",
+   "seconds": 1.56
+  },
+  "thats_penguin": {
+   "hash": "dc282b5915d055c4",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the penguin.",
+   "seconds": 1.59
+  },
+  "thats_pteranodon": {
+   "hash": "b2453b948d714652",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the pteranodon.",
+   "seconds": 1.86
+  },
+  "thats_rabbit": {
+   "hash": "0c7663b04178e82d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the rabbit.",
+   "seconds": 1.61
+  },
+  "thats_sheep": {
+   "hash": "6e2ebbf71883f7b5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the sheep.",
+   "seconds": 1.47
+  },
+  "thats_spinosaurus": {
+   "hash": "09ffed7053da822d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the spinosaurus.",
+   "seconds": 1.9
+  },
+  "thats_stegosaurus": {
+   "hash": "85bcf45af3a09d79",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the stegosaurus.",
+   "seconds": 1.96
+  },
+  "thats_tiger": {
+   "hash": "2ce360666c8390da",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the tiger.",
+   "seconds": 1.52
+  },
+  "thats_trex": {
+   "hash": "e80dc6f655f6526f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the T-rex.",
+   "seconds": 1.57
+  },
+  "thats_triceratops": {
+   "hash": "40dcd806939848b6",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the triceratops.",
+   "seconds": 2.05
+  },
+  "thats_velociraptor": {
+   "hash": "df1ba3abd1050129",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the velociraptor.",
+   "seconds": 2.02
+  },
+  "thats_whale": {
+   "hash": "2dbd5627a3d51200",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Hmm, that's the whale.",
+   "seconds": 1.43
+  },
+  "tickle_achoo": {
+   "hash": "56236bbddc3925ac",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Ah... ah... choo!",
+   "seconds": 1.58
+  },
+  "tickle_boop": {
+   "hash": "69d3bdcdcee19421",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Boop! My nose!",
+   "seconds": 1.21
+  },
+  "tickle_wheee": {
+   "hash": "b34062e15a064858",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Wheee! Round and round!",
+   "seconds": 1.5
+  },
+  "tiger": {
+   "hash": "410f76d01d8a9981",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Tiger",
+   "seconds": 0.74
+  },
+  "tiger_sound": {
+   "hash": "cf2e41baf45bf831",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Grrr!",
+   "seconds": 0.7
+  },
+  "tracks_joke": {
+   "hash": "447683e139d3132a",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Big feet, but a little friend!",
+   "seconds": 1.72
+  },
+  "tracks_who": {
+   "hash": "eeaed3ee9c801072",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Who is hiding here?",
+   "seconds": 1.21
+  },
+  "trex": {
+   "hash": "0b6e84c1f79b7662",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "T-rex",
+   "seconds": 0.72
+  },
+  "trex_sound": {
+   "hash": "b8956d2cdd4aa0b8",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Rawr!",
+   "seconds": 0.64
+  },
+  "triceratops": {
+   "hash": "ea17f57cff080a33",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Triceratops",
+   "seconds": 1.06
+  },
+  "triceratops_sound": {
+   "hash": "000859086f941db0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Stomp stomp!",
+   "seconds": 1.02
+  },
+  "velociraptor": {
+   "hash": "26ec3d3db26e92e5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Velociraptor",
+   "seconds": 1.15
+  },
+  "velociraptor_sound": {
+   "hash": "df275448e640cf46",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Zoom zoom!",
+   "seconds": 0.92
+  },
+  "whale": {
+   "hash": "c976b88a482c0024",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Whale",
+   "seconds": 0.66
+  },
+  "whale_sound": {
+   "hash": "7a649b170eeac2d2",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Splash!",
+   "seconds": 0.84
+  },
+  "where_ankylosaurus": {
+   "hash": "61b4153b111d9cdd",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the ankylosaurus's shadow!",
+   "seconds": 1.99
+  },
+  "where_bear": {
+   "hash": "a931ae914cc2a4a0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the bear's shadow!",
+   "seconds": 1.39
+  },
+  "where_bee": {
+   "hash": "f64073f55b5cf1dd",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the bee's shadow!",
+   "seconds": 1.38
+  },
+  "where_brachiosaurus": {
+   "hash": "b9d4ecb5281b1444",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the brachiosaurus's shadow!",
+   "seconds": 1.96
+  },
+  "where_cat": {
+   "hash": "dc13a7f09fc7841d",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the cat's shadow!",
+   "seconds": 1.36
+  },
+  "where_chicken": {
+   "hash": "2b1673f458a87fc5",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the chicken's shadow!",
+   "seconds": 1.48
+  },
+  "where_cow": {
+   "hash": "08326111baddc9b2",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the cow's shadow!",
+   "seconds": 1.38
+  },
+  "where_crocodile": {
+   "hash": "f42b1eab6e965964",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the crocodile's shadow!",
+   "seconds": 1.65
+  },
+  "where_dog": {
+   "hash": "4b877fd298469baa",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the dog's shadow!",
+   "seconds": 1.41
+  },
+  "where_duck": {
+   "hash": "6ccdd086dab2536f",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the duck's shadow!",
+   "seconds": 1.33
+  },
+  "where_elephant": {
+   "hash": "5fcdfd47d5990bdb",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the elephant's shadow!",
+   "seconds": 1.56
+  },
+  "where_fish": {
+   "hash": "31c0b28e244e725e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the fish's shadow!",
+   "seconds": 1.47
+  },
+  "where_frog": {
+   "hash": "d6c349113a1cac33",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the frog's shadow!",
+   "seconds": 1.46
+  },
+  "where_giraffe": {
+   "hash": "89953817b58b9386",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the giraffe's shadow!",
+   "seconds": 1.48
+  },
+  "where_horse": {
+   "hash": "0d79ab74fa509b25",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the horse's shadow!",
+   "seconds": 1.48
+  },
+  "where_koala": {
+   "hash": "85876c5b18a60ca7",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the koala's shadow!",
+   "seconds": 1.58
+  },
+  "where_lion": {
+   "hash": "8c197dd00f0a4419",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the lion's shadow!",
+   "seconds": 1.44
+  },
+  "where_monkey": {
+   "hash": "57b49160e28b0942",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the monkey's shadow!",
+   "seconds": 1.53
+  },
+  "where_mouse": {
+   "hash": "82832853dce2b041",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the mouse's shadow!",
+   "seconds": 1.5
+  },
+  "where_owl": {
+   "hash": "8accec96fb8447ae",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the owl's shadow!",
+   "seconds": 1.33
+  },
+  "where_panda": {
+   "hash": "3798112bf60ccd4e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the panda's shadow!",
+   "seconds": 1.53
+  },
+  "where_penguin": {
+   "hash": "aa561de0dd552d82",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the penguin's shadow!",
+   "seconds": 1.52
+  },
+  "where_pteranodon": {
+   "hash": "363dd03e79c3b3bd",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the pteranodon's shadow!",
+   "seconds": 1.71
+  },
+  "where_rabbit": {
+   "hash": "31f29fca680c57ce",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the rabbit's shadow!",
+   "seconds": 1.47
+  },
+  "where_sheep": {
+   "hash": "22118e5b34f4129c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the sheep's shadow!",
+   "seconds": 1.34
+  },
+  "where_spinosaurus": {
+   "hash": "b8e5a04bc24ebaa1",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the spinosaurus's shadow!",
+   "seconds": 1.84
+  },
+  "where_stegosaurus": {
+   "hash": "d2ed61743df5ecff",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the stegosaurus's shadow!",
+   "seconds": 1.89
+  },
+  "where_tiger": {
+   "hash": "a5bc956ed3176cf0",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the tiger's shadow!",
+   "seconds": 1.49
+  },
+  "where_trex": {
+   "hash": "837cacaddf16789e",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the T-rex's shadow!",
+   "seconds": 1.58
+  },
+  "where_triceratops": {
+   "hash": "01683ae02ca60d6b",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the triceratops's shadow!",
+   "seconds": 1.98
+  },
+  "where_velociraptor": {
+   "hash": "20ef3f4b59ef752c",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the velociraptor's shadow!",
+   "seconds": 1.88
+  },
+  "where_whale": {
+   "hash": "c8de03f403335892",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Find the whale's shadow!",
+   "seconds": 1.36
+  },
+  "yum_1": {
+   "hash": "d4d58e94d2f0e2c9",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Yum! Munch, munch!",
+   "seconds": 1.43
+  },
+  "yum_2": {
+   "hash": "151e63475b8bf962",
+   "voice": "af_heart",
+   "speed": 0.85,
+   "v": 2,
+   "text": "Mmm! That's yummy!",
+   "seconds": 1.52
+  }
+ }
+}
